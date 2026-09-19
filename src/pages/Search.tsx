@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { SearchIcon } from "lucide-react";
+import { Link } from "react-router";
 
 export default function Search() {
   const [term, setTerm] = useState("");
@@ -93,7 +94,7 @@ export default function Search() {
               )}
               <div className="mt-8 text-center">
                 <Button variant="outline" asChild>
-                  <a href="/report">Report a scam instead</a>
+                  <Link to="/report">Report a scam instead</Link>
                 </Button>
               </div>
             </>

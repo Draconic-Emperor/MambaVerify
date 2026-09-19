@@ -1,24 +1,44 @@
 import { motion } from "framer-motion";
+import { Button } from "@/components/ui/button";
+import { ScanSearch, ShieldAlert } from "lucide-react";
+import { Link } from "react-router";
 
 export default function NotFound() {
   return (
     <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5 }}
-      className="min-h-screen flex flex-col"
+      className="relative flex min-h-screen flex-col items-center justify-center bg-background px-5 text-center"
     >
-
-      
-      {/* Main Content */}
-      <div className="flex-1 flex flex-col items-center justify-center">
-        <div className="max-w-5xl mx-auto relative px-4">
-          <div className="flex items-center justify-center min-h-[200px]">
-            <div className="text-center">
-              <h1 className="text-4xl font-bold text-gray-900 mb-4">404</h1>
-              <p className="text-lg text-gray-600">Page Not Found</p>
-            </div>
-          </div>
+      <div className="grid-backdrop absolute inset-0" aria-hidden />
+      <div className="relative">
+        <div className="mx-auto flex size-12 items-center justify-center rounded-lg border hairline bg-card">
+          <ShieldAlert className="size-5 text-muted-foreground" />
+        </div>
+        <p className="mt-6 text-xs font-medium uppercase tracking-micro text-muted-foreground">
+          404 — Page not found
+        </p>
+        <h1 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+          This page couldn't be verified
+        </h1>
+        <p className="mx-auto mt-3 max-w-md text-[15px] leading-relaxed text-muted-foreground">
+          Unlike a suspicious message, this one is harmless — the page simply
+          doesn't exist. Head back and let's keep you protected.
+        </p>
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <Button asChild>
+            <Link to="/">
+              <ScanSearch className="size-4" />
+              Back to home
+            </Link>
+          </Button>
+          <Button variant="outline" asChild>
+            <Link to="/analyzer">Analyze a message</Link>
+          </Button>
+          <Button variant="outline" asChild>
+            <Link to="/education">Education Center</Link>
+          </Button>
         </div>
       </div>
     </motion.div>
