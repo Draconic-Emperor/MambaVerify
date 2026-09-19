@@ -48,10 +48,10 @@ export function ReportCard({ report }: { report: ReportLike }) {
     report.phoneNumber || report.email || report.website || report.message;
 
   return (
-    <Card className="shadow-none">
+    <Card className="shadow-none transition-all hover:-translate-y-0.5 hover:border-cyan-300/30 hover:shadow-[0_8px_30px_-10px_oklch(0.65_0.16_250/45%)]">
       <CardContent className="pt-6">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-          <Badge variant="outline" className="gap-1.5">
+          <Badge variant="outline" className="gap-1.5 border-cyan-300/25 text-cyan-100/90">
             <Icon className="size-3" />
             {meta.label}
           </Badge>
@@ -164,8 +164,8 @@ export function EmptyState({
 
 export function WarningStrip({ children }: { children: React.ReactNode }) {
   return (
-    <div className="flex items-start gap-2.5 rounded-md border border-destructive/25 bg-destructive/10 px-3.5 py-3">
-      <AlertTriangle className="mt-0.5 size-4 shrink-0 text-destructive" />
+    <div className="flex items-start gap-2.5 rounded-md border border-rose-400/30 bg-rose-400/10 px-3.5 py-3 shadow-[inset_0_0_24px_oklch(0.62_0.2_15/12%)]">
+      <AlertTriangle className="mt-0.5 size-4 shrink-0 text-rose-300" />
       <p className="text-[13px] leading-relaxed text-foreground/90">{children}</p>
     </div>
   );

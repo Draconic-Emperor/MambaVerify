@@ -121,14 +121,16 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
             <>
               <CardHeader className="text-center">
               <div className="flex justify-center">
-                    <img
-                      src={logo}
-                      alt="Lock Icon"
-                      width={64}
-                      height={64}
-                      className="rounded-lg mb-4 mt-4 cursor-pointer"
-                      onClick={() => navigate("/")}
-                    />
+                    <span className="relative inline-flex">
+                      <img
+                        src={logo}
+                        alt="Lock Icon"
+                        width={64}
+                        height={64}
+                        className="rounded-lg mb-4 mt-4 cursor-pointer drop-shadow-[0_0_18px_oklch(0.7_0.15_230/55%)]"
+                        onClick={() => navigate("/")}
+                      />
+                    </span>
                   </div>
                 <CardTitle className="text-xl">Get Started</CardTitle>
                 <CardDescription>
@@ -277,7 +279,7 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
             </>
           )}
 
-          <div className="py-4 px-6 text-xs text-center text-muted-foreground bg-muted border-t rounded-b-lg">
+          <div className="py-4 px-6 text-xs text-center text-muted-foreground glass border-0 border-t rounded-b-lg" style={{ borderTopColor: "oklch(0.75 0.06 260 / 11%)" }}>
             Secured by{" "}
             <a
               href="https://freebuff.com"

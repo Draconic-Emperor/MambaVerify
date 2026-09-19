@@ -44,74 +44,74 @@
     "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
-/* CHANGE VALUES FOR THEME — Minimalism: near-monochrome dark, generous whitespace */
+/* ── THEME: "Out of this world" — deep-space navy, aurora cyan→violet accents ── */
 :root {
   --radius: 0.5rem;
-  --background: oklch(0.165 0.006 260);
-  --foreground: oklch(0.96 0 0);
-  --card: oklch(0.19 0.006 260);
-  --card-foreground: oklch(0.96 0 0);
-  --popover: oklch(0.19 0.006 260);
-  --popover-foreground: oklch(0.96 0 0);
+  --background: oklch(0.14 0.03 275);
+  --foreground: oklch(0.96 0.008 250);
+  --card: oklch(0.18 0.032 275);
+  --card-foreground: oklch(0.96 0.008 250);
+  --popover: oklch(0.18 0.032 275);
+  --popover-foreground: oklch(0.96 0.008 250);
   --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.165 0.006 260);
-  --secondary: oklch(0.24 0.006 260);
-  --secondary-foreground: oklch(0.96 0 0);
-  --muted: oklch(0.23 0.006 260);
-  --muted-foreground: oklch(0.64 0.006 260);
-  --accent: oklch(0.24 0.006 260);
-  --accent-foreground: oklch(0.96 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(1 0 0 / 8%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.985 0 0);
-  --chart-1: oklch(0.7 0.08 240);
-  --chart-2: oklch(0.64 0.13 150);
-  --chart-3: oklch(0.62 0.16 80);
-  --chart-4: oklch(0.58 0.19 27);
-  --chart-5: oklch(0.55 0.02 260);
-  --sidebar: oklch(0.19 0.006 260);
-  --sidebar-foreground: oklch(0.96 0 0);
+  --primary-foreground: oklch(0.14 0.03 275);
+  --secondary: oklch(0.23 0.04 275);
+  --secondary-foreground: oklch(0.96 0.008 250);
+  --muted: oklch(0.22 0.035 275);
+  --muted-foreground: oklch(0.66 0.035 260);
+  --accent: oklch(0.23 0.04 275);
+  --accent-foreground: oklch(0.96 0.008 250);
+  --destructive: oklch(0.62 0.22 22);
+  --border: oklch(0.75 0.06 260 / 12%);
+  --input: oklch(0.75 0.06 260 / 15%);
+  --ring: oklch(0.85 0.09 210);
+  --chart-1: oklch(0.8 0.13 205);
+  --chart-2: oklch(0.72 0.15 285);
+  --chart-3: oklch(0.68 0.16 150);
+  --chart-4: oklch(0.62 0.19 27);
+  --chart-5: oklch(0.6 0.03 275);
+  --sidebar: oklch(0.18 0.032 275);
+  --sidebar-foreground: oklch(0.96 0.008 250);
   --sidebar-primary: oklch(0.985 0 0);
-  --sidebar-primary-foreground: oklch(0.165 0.006 260);
-  --sidebar-accent: oklch(0.24 0.006 260);
-  --sidebar-accent-foreground: oklch(0.96 0 0);
-  --sidebar-border: oklch(1 0 0 / 8%);
-  --sidebar-ring: oklch(0.985 0 0);
+  --sidebar-primary-foreground: oklch(0.14 0.03 275);
+  --sidebar-accent: oklch(0.23 0.04 275);
+  --sidebar-accent-foreground: oklch(0.96 0.008 250);
+  --sidebar-border: oklch(0.75 0.06 260 / 12%);
+  --sidebar-ring: oklch(0.85 0.09 210);
 }
 
 .dark {
-  --background: oklch(0.165 0.006 260);
-  --foreground: oklch(0.96 0 0);
-  --card: oklch(0.19 0.006 260);
-  --card-foreground: oklch(0.96 0 0);
-  --popover: oklch(0.19 0.006 260);
-  --popover-foreground: oklch(0.96 0 0);
+  --background: oklch(0.14 0.03 275);
+  --foreground: oklch(0.96 0.008 250);
+  --card: oklch(0.18 0.032 275);
+  --card-foreground: oklch(0.96 0.008 250);
+  --popover: oklch(0.18 0.032 275);
+  --popover-foreground: oklch(0.96 0.008 250);
   --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.165 0.006 260);
-  --secondary: oklch(0.24 0.006 260);
-  --secondary-foreground: oklch(0.96 0 0);
-  --muted: oklch(0.23 0.006 260);
-  --muted-foreground: oklch(0.64 0.006 260);
-  --accent: oklch(0.24 0.006 260);
-  --accent-foreground: oklch(0.96 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 8%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.985 0 0);
-  --chart-1: oklch(0.7 0.08 240);
-  --chart-2: oklch(0.64 0.13 150);
-  --chart-3: oklch(0.62 0.16 80);
-  --chart-4: oklch(0.58 0.19 27);
-  --chart-5: oklch(0.55 0.02 260);
-  --sidebar: oklch(0.19 0.006 260);
-  --sidebar-foreground: oklch(0.96 0 0);
+  --primary-foreground: oklch(0.14 0.03 275);
+  --secondary: oklch(0.23 0.04 275);
+  --secondary-foreground: oklch(0.96 0.008 250);
+  --muted: oklch(0.22 0.035 275);
+  --muted-foreground: oklch(0.66 0.035 260);
+  --accent: oklch(0.23 0.04 275);
+  --accent-foreground: oklch(0.96 0.008 250);
+  --destructive: oklch(0.68 0.2 22);
+  --border: oklch(0.75 0.06 260 / 12%);
+  --input: oklch(0.75 0.06 260 / 15%);
+  --ring: oklch(0.85 0.09 210);
+  --chart-1: oklch(0.8 0.13 205);
+  --chart-2: oklch(0.72 0.15 285);
+  --chart-3: oklch(0.68 0.16 150);
+  --chart-4: oklch(0.62 0.19 27);
+  --chart-5: oklch(0.6 0.03 275);
+  --sidebar: oklch(0.18 0.032 275);
+  --sidebar-foreground: oklch(0.96 0.008 250);
   --sidebar-primary: oklch(0.985 0 0);
-  --sidebar-primary-foreground: oklch(0.165 0.006 260);
-  --sidebar-accent: oklch(0.24 0.006 260);
-  --sidebar-accent-foreground: oklch(0.96 0 0);
-  --sidebar-border: oklch(1 0 0 / 8%);
-  --sidebar-ring: oklch(0.985 0 0);
+  --sidebar-primary-foreground: oklch(0.14 0.03 275);
+  --sidebar-accent: oklch(0.23 0.04 275);
+  --sidebar-accent-foreground: oklch(0.96 0.008 250);
+  --sidebar-border: oklch(0.75 0.06 260 / 12%);
+  --sidebar-ring: oklch(0.85 0.09 210);
 }
 
 @layer base {
@@ -128,8 +128,8 @@
     letter-spacing: -0.006em;
   }
   ::selection {
-    background: oklch(0.985 0 0 / 90%);
-    color: oklch(0.165 0.006 260);
+    background: oklch(0.8 0.13 205 / 85%);
+    color: oklch(0.14 0.03 275);
   }
   button:not([disabled]),
   [role="button"]:not([disabled]) {
@@ -139,7 +139,7 @@
 
 @layer utilities {
   .hairline {
-    border-color: oklch(1 0 0 / 7%);
+    border-color: oklch(0.75 0.06 260 / 11%);
   }
   .text-balance {
     text-wrap: balance;
@@ -147,12 +147,105 @@
   .tracking-micro {
     letter-spacing: 0.14em;
   }
-  /* Quiet grid backdrop used sparingly in hero sections */
+
+  /* ── Cosmic utilities ─────────────────────────────────────────────── */
+
+  /* Faint starfield + soft nebula glows, anchored to the top of a section */
   .grid-backdrop {
     background-image:
-      linear-gradient(to right, oklch(1 0 0 / 3.5%) 1px, transparent 1px),
-      linear-gradient(to bottom, oklch(1 0 0 / 3.5%) 1px, transparent 1px);
-    background-size: 44px 44px;
-    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 40%, transparent 100%);
+      radial-gradient(ellipse 55% 45% at 22% -5%, oklch(0.7 0.13 205 / 16%), transparent 60%),
+      radial-gradient(ellipse 50% 42% at 80% 0%, oklch(0.62 0.19 295 / 15%), transparent 62%),
+      radial-gradient(ellipse 70% 55% at 50% 8%, oklch(0.45 0.07 260 / 12%), transparent 70%),
+      radial-gradient(1.5px 1.5px at 12% 22%, oklch(0.95 0.05 210 / 65%), transparent 100%),
+      radial-gradient(1px 1px at 28% 64%, oklch(0.9 0.05 300 / 55%), transparent 100%),
+      radial-gradient(1.5px 1.5px at 45% 38%, oklch(0.95 0.05 210 / 50%), transparent 100%),
+      radial-gradient(1px 1px at 62% 72%, oklch(0.9 0.05 300 / 60%), transparent 100%),
+      radial-gradient(1.5px 1.5px at 78% 30%, oklch(0.95 0.05 210 / 55%), transparent 100%),
+      radial-gradient(1px 1px at 88% 58%, oklch(0.9 0.05 300 / 45%), transparent 100%),
+      radial-gradient(1px 1px at 34% 86%, oklch(0.95 0.05 210 / 40%), transparent 100%);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, black 35%, transparent 100%);
+  }
+
+  /* Cyan → violet gradient text */
+  .text-gradient {
+    background-image: linear-gradient(
+      92deg,
+      oklch(0.85 0.12 200) 0%,
+      oklch(0.8 0.13 220) 32%,
+      oklch(0.75 0.14 285) 68%,
+      oklch(0.78 0.15 310) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Primary button with cyan→violet gradient + hover glow */
+  .btn-gradient {
+    background-image: linear-gradient(
+      120deg,
+      oklch(0.72 0.14 210) 0%,
+      oklch(0.68 0.15 250) 55%,
+      oklch(0.64 0.18 285) 100%
+    );
+    color: oklch(0.99 0.005 250);
+    box-shadow:
+      0 0 0 1px oklch(0.8 0.12 220 / 35%),
+      0 8px 24px -8px oklch(0.65 0.16 250 / 45%);
+    transition: box-shadow 200ms ease, filter 200ms ease, transform 200ms ease;
+  }
+  .btn-gradient:hover:not(:disabled) {
+    filter: brightness(1.12);
+    box-shadow:
+      0 0 0 1px oklch(0.85 0.13 220 / 55%),
+      0 10px 32px -6px oklch(0.68 0.17 260 / 60%);
+  }
+  .btn-gradient:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  /* Frosted glass panel */
+  .glass {
+    background: oklch(0.2 0.035 275 / 55%);
+    backdrop-filter: blur(14px) saturate(1.15);
+    border: 1px solid oklch(0.8 0.1 240 / 14%);
+  }
+
+  /* Soft outer glow, used sparingly for emphasis */
+  .glow-ring {
+    box-shadow:
+      0 0 0 1px oklch(0.8 0.12 220 / 28%),
+      0 0 32px -6px oklch(0.65 0.16 250 / 35%);
+  }
+
+  /* Slow-drifting aurora ribbon behind hero headings */
+  .aurora {
+    position: absolute;
+    inset: -20% -10% auto -10%;
+    height: 70%;
+    background:
+      radial-gradient(38% 55% at 28% 40%, oklch(0.65 0.17 220 / 22%), transparent 70%),
+      radial-gradient(30% 50% at 58% 30%, oklch(0.6 0.19 285 / 20%), transparent 70%),
+      radial-gradient(26% 45% at 78% 55%, oklch(0.62 0.16 320 / 16%), transparent 70%);
+    filter: blur(42px);
+    animation: aurora-drift 14s ease-in-out infinite alternate;
+    pointer-events: none;
+  }
+
+  @keyframes aurora-drift {
+    from {
+      transform: translate3d(-2%, -1%, 0) scale(1);
+    }
+    to {
+      transform: translate3d(2.5%, 2%, 0) scale(1.06);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aurora {
+    animation: none;
   }
 }

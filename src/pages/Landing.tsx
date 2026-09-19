@@ -12,6 +12,7 @@ import {
   Phone,
   ScanSearch,
   ShieldCheck,
+  Sparkles,
 } from "lucide-react";
 import { Link } from "react-router";
 
@@ -57,6 +58,7 @@ export default function Landing() {
     <Page>
       {/* ── Hero ─────────────────────────────────────────────────────── */}
       <section className="relative overflow-hidden">
+        <div className="aurora" aria-hidden />
         <div className="grid-backdrop absolute inset-0" aria-hidden />
         <div className="relative mx-auto w-full max-w-6xl px-5 pb-20 pt-24 sm:px-8 sm:pb-28 sm:pt-32">
           <motion.div
@@ -64,14 +66,14 @@ export default function Landing() {
             transition={{ duration: 0.5 }}
             className="max-w-3xl"
           >
-            <div className="inline-flex items-center gap-2 rounded-full border hairline bg-card px-3.5 py-1.5 text-xs text-muted-foreground">
-              <ShieldCheck className="size-3.5" />
+            <div className="glass inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs text-muted-foreground">
+              <ShieldCheck className="size-3.5 text-cyan-300/90" />
               Rules-based detection · No AI · No sign-up needed
             </div>
             <h1 className="mt-7 text-4xl font-semibold leading-[1.08] tracking-tight text-balance sm:text-6xl">
               Spot the scam
               <br />
-              <span className="text-muted-foreground">before it spots you.</span>
+              <span className="text-gradient">before it spots you.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
               Paste a suspicious message, SMS, or email and get an instant risk
@@ -79,7 +81,7 @@ export default function Landing() {
               patterns behind the scams hitting inboxes every day.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
-              <Button size="lg" className="h-11 px-6 text-[15px]" asChild>
+              <Button size="lg" className="btn-gradient h-11 px-6 text-[15px] border-0" asChild>
                 <Link to="/analyzer">
                   <ScanSearch className="size-4" />
                   Analyze a message
@@ -88,7 +90,7 @@ export default function Landing() {
               <Button
                 size="lg"
                 variant="outline"
-                className="h-11 px-6 text-[15px]"
+                className="h-11 px-6 text-[15px] glow-ring border-transparent bg-card/60 backdrop-blur"
                 asChild
               >
                 <Link to="/education">
@@ -113,9 +115,9 @@ export default function Landing() {
             ].map(({ icon: Icon, label }) => (
               <div
                 key={label}
-                className="flex items-center gap-2.5 rounded-lg border hairline bg-card/50 px-4 py-3.5 text-[13px] text-muted-foreground"
+                className="glass flex items-center gap-2.5 rounded-lg px-4 py-3.5 text-[13px] text-muted-foreground"
               >
-                <Icon className="size-4 shrink-0" />
+                <Icon className="size-4 shrink-0 text-cyan-300/80" />
                 {label}
               </div>
             ))}
@@ -150,10 +152,10 @@ export default function Landing() {
                 transition={{ duration: 0.45, delay: i * 0.1 }}
               >
                 <div className="flex items-baseline gap-3">
-                  <span className="text-xs font-medium tracking-micro text-muted-foreground">
+                  <span className="text-xs font-medium tracking-micro text-cyan-300/80">
                     {s.step}
                   </span>
-                  <div className="h-px flex-1 bg-border" />
+                  <div className="h-px flex-1 bg-gradient-to-r from-cyan-400/40 via-violet-400/25 to-transparent" />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold tracking-tight">
                   {s.title}
@@ -168,8 +170,9 @@ export default function Landing() {
       </section>
 
       {/* ── Stats ────────────────────────────────────────────────────── */}
-      <section className="border-t hairline bg-card/30">
-        <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8">
+      <section className="relative overflow-hidden border-t hairline">
+        <div className="aurora" aria-hidden />
+        <div className="relative mx-auto w-full max-w-6xl px-5 py-16 sm:px-8">
           <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
             {[
               { value: stats.scans.toLocaleString(), label: "Messages analyzed" },
@@ -182,17 +185,17 @@ export default function Landing() {
                 {...fadeUp}
                 transition={{ duration: 0.45, delay: i * 0.08 }}
               >
-                <p className="text-3xl font-semibold tracking-tight sm:text-4xl">
+                <p className="text-gradient text-3xl font-semibold tracking-tight sm:text-4xl">
                   {s.value}
                 </p>
                 <p className="mt-1.5 text-[13px] text-muted-foreground">
                   {s.label}
-              </p>
+                </p>
               </motion.div>
             ))}
           </div>
         </div>
-      </section>
+</section>
 
       {/* ── Education ────────────────────────────────────────────────── */}
       <section className="border-t hairline">
@@ -222,15 +225,15 @@ export default function Landing() {
               >
                 <Link
                   to={`/education/${a.slug}`}
-                  className="group block rounded-lg border hairline bg-card p-6 transition-colors hover:bg-accent/40"
+                  className="group block rounded-lg border hairline bg-card p-6 transition-all hover:-translate-y-0.5 hover:border-cyan-300/30 hover:bg-accent/50 hover:shadow-[0_8px_30px_-10px_oklch(0.65_0.16_250/45%)]"
                 >
                   <h3 className="text-[15px] font-semibold tracking-tight">
                     {a.title}
-                  </h3>
+                </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     {a.blurb}
                   </p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] text-foreground/80 transition-colors group-hover:text-foreground">
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-[13px] text-cyan-200/90 transition-colors group-hover:text-cyan-100">
                     Read guide
                     <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
                   </span>
@@ -242,8 +245,9 @@ export default function Landing() {
       </section>
 
       {/* ── Community reports ────────────────────────────────────────── */}
-      <section className="border-t hairline bg-card/30">
-        <div className="mx-auto w-full max-w-6xl px-5 py-20 sm:px-8">
+      <section className="relative overflow-hidden border-t hairline">
+        <div className="aurora" aria-hidden />
+        <div className="relative mx-auto w-full max-w-6xl px-5 py-20 sm:px-8">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <p className="text-xs font-medium uppercase tracking-micro text-muted-foreground">
@@ -276,7 +280,7 @@ export default function Landing() {
                 <p className="mt-1 text-[13px] text-muted-foreground">
                   Be the first to warn the community.
                 </p>
-                <Button size="sm" className="mt-5" asChild>
+                <Button size="sm" className="btn-gradient mt-5 border-0" asChild>
                   <Link to="/report">Report a scam</Link>
                 </Button>
               </div>
@@ -286,24 +290,30 @@ export default function Landing() {
       </section>
 
       {/* ── Final CTA ────────────────────────────────────────────────── */}
-      <section className="border-t hairline">
-        <div className="mx-auto w-full max-w-6xl px-5 py-24 sm:px-8">
+      <section className="relative overflow-hidden border-t hairline">
+        <div className="grid-backdrop absolute inset-0" aria-hidden />
+        <div className="relative mx-auto w-full max-w-6xl px-5 py-24 sm:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
-              One suspicious message away from peace of mind
+            <div className="glass mx-auto flex w-fit items-center gap-2 rounded-full px-3.5 py-1.5 text-xs text-muted-foreground">
+              <Sparkles className="size-3.5 text-violet-300/90" />
+              Free forever · Your messages never leave the rules engine
+            </div>
+            <h2 className="mt-6 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              One suspicious message away from{" "}
+              <span className="text-gradient">peace of mind</span>
             </h2>
             <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
               No account needed to analyze a message. Create a free account to
               keep your scan history and track the reports you file.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-              <Button size="lg" className="h-11 px-6" asChild>
+              <Button size="lg" className="btn-gradient h-11 px-6 border-0" asChild>
                 <Link to="/analyzer">Try the analyzer</Link>
               </Button>
               <Button
                 size="lg"
                 variant="outline"
-                className="h-11 px-6"
+                className="h-11 px-6 border-transparent bg-card/60 backdrop-blur"
                 asChild
               >
                 <Link to="/auth">Create free account</Link>

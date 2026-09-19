@@ -38,15 +38,15 @@ const CATEGORY_ORDER = [
 ] as const;
 
 function scoreColor(score: number) {
-  if (score >= 60) return "text-destructive";
-  if (score >= 30) return "text-yellow-500";
-  return "text-emerald-500";
+  if (score >= 60) return "text-rose-400";
+  if (score >= 30) return "text-amber-300";
+  return "text-cyan-300";
 }
 
 function progressColor(score: number) {
-  if (score >= 60) return "bg-destructive";
-  if (score >= 30) return "bg-yellow-500";
-  return "bg-emerald-500";
+  if (score >= 60) return "bg-rose-500";
+  if (score >= 30) return "bg-amber-400";
+  return "bg-cyan-400";
 }
 
 export default function Analyzer() {
@@ -108,16 +108,16 @@ export default function Analyzer() {
                 <button
                   type="button"
                   onClick={() => setText(SAMPLE)}
-                  className="text-xs text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+                  className="text-xs text-muted-foreground underline-offset-4 hover:text-cyan-200 hover:underline"
                 >
-                  <Sparkles className="mr-1 inline size-3.5" />
+                  <Sparkles className="mr-1 inline size-3.5 text-violet-300/90" />
                   Try an example scam message
                 </button>
                 <div className="flex items-center gap-3">
                   <span className="text-xs text-muted-foreground">
                     {text.length.toLocaleString()} / 10,000
                   </span>
-                  <Button onClick={handleAnalyze} disabled={loading}>
+                  <Button onClick={handleAnalyze} disabled={loading} className="btn-gradient border-0">
                     {loading ? (
                       <Loader2 className="size-4 animate-spin" />
                     ) : (
@@ -139,7 +139,7 @@ export default function Analyzer() {
                 <div className="flex flex-wrap items-center gap-4">
                   <div className="flex size-16 shrink-0 flex-col items-center justify-center rounded-lg border hairline">
                     <span
-                      className={`text-2xl font-semibold ${scoreColor(result.riskScore)}`}
+                      className={`text-2xl font-semibold ${scoreColor(result.riskScore)} drop-shadow-[0_0_12px_oklch(0.7_0.15_240/40%)]`}
                     >
                       {result.riskScore}
                     </span>
@@ -197,7 +197,7 @@ export default function Analyzer() {
                           <ul className="mt-2.5 space-y-3">
                             {group.map((f, i) => (
                               <li key={i} className="flex gap-3">
-                                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-destructive/70" />
+                                <span className="mt-2 size-1.5 shrink-0 rounded-full bg-rose-400/80 shadow-[0_0_6px_oklch(0.65_0.2_15/70%)]" />
                                 <div>
                                   <p className="text-sm font-medium">
                                     {f.label}
@@ -230,7 +230,7 @@ export default function Analyzer() {
                 <ul className="mt-4 space-y-3">
                   {result.recommendations.map((rec, i) => (
                     <li key={i} className="flex gap-3">
-                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-emerald-500/80" />
+                      <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-cyan-300/90" />
                       <p className="text-[14.5px] leading-relaxed text-muted-foreground">
                         {rec}
                       </p>

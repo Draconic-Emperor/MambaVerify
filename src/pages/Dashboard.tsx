@@ -25,9 +25,9 @@ function riskBadge(level: string) {
 }
 
 function scoreColor(score: number) {
-  if (score >= 60) return "text-destructive";
-  if (score >= 30) return "text-yellow-500";
-  return "text-emerald-500";
+  if (score >= 60) return "text-rose-400";
+  if (score >= 30) return "text-amber-300";
+  return "text-cyan-300";
 }
 
 export default function Dashboard() {
@@ -73,7 +73,7 @@ export default function Dashboard() {
               Your Workspace
             </p>
             <h1 className="mt-3 text-3xl font-semibold tracking-tight">
-              Welcome{user?.name ? `, ${user.name}` : ""}
+              Welcome{user?.name ? `, ${user.name}` : ""} <span className="text-gradient">✦</span>
             </h1>
             <p className="mt-2 text-sm text-muted-foreground">
               {user?.email ?? "Signed in"} · Member since{" "}

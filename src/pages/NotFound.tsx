@@ -11,6 +11,7 @@ export default function NotFound() {
       transition={{ duration: 0.5 }}
       className="relative flex min-h-screen flex-col items-center justify-center bg-background px-5 text-center"
     >
+      <div className="aurora" aria-hidden />
       <div className="grid-backdrop absolute inset-0" aria-hidden />
       <div className="relative">
         <div className="mx-auto flex size-12 items-center justify-center rounded-lg border hairline bg-card">
@@ -20,7 +21,7 @@ export default function NotFound() {
           404 — Page not found
         </p>
         <h1 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-          This page couldn't be verified
+          This page <span className="text-gradient">couldn't be verified</span>
         </h1>
         <p className="mx-auto mt-3 max-w-md text-[15px] leading-relaxed text-muted-foreground">
           Unlike a suspicious message, this one is harmless — the page simply

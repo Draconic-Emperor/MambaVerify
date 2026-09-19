@@ -37,16 +37,19 @@ export function SiteHeader() {
   };
 
   return (
-    <header className="sticky top-0 z-40 border-b hairline bg-background/85 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b hairline bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-5 sm:px-8">
-        <Link to="/" className="flex items-center gap-2.5">
-          <img
-            src={logo}
-            alt="ScamShield AI"
-            className="size-7 rounded-md"
-          />
+        <Link to="/" className="group flex items-center gap-2.5">
+          <span className="relative flex items-center">
+            <img
+              src={logo}
+              alt="ScamShield AI"
+              className="size-7 rounded-md transition-transform duration-300 group-hover:scale-110"
+            />
+            <span className="pointer-events-none absolute inset-0 rounded-md shadow-[0_0_16px_2px_oklch(0.7_0.15_220/45%)]" />
+          </span>
           <span className="text-[15px] font-semibold tracking-tight">
-            ScamShield&nbsp;AI
+            ScamShield<span className="text-gradient">&nbsp;AI</span>
           </span>
         </Link>
 
@@ -58,7 +61,7 @@ export function SiteHeader() {
               className={({ isActive }) =>
                 `text-[13.5px] transition-colors ${
                   isActive
-                    ? "text-foreground"
+                    ? "text-cyan-200"
                     : "text-muted-foreground hover:text-foreground"
                 }`
               }
@@ -107,7 +110,7 @@ export function SiteHeader() {
               <Button variant="ghost" size="sm" asChild>
                 <Link to="/auth">Sign in</Link>
               </Button>
-              <Button size="sm" asChild>
+              <Button size="sm" className="btn-gradient border-0" asChild>
                 <Link to="/auth">Get started</Link>
               </Button>
             </>
