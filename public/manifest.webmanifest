@@ -1,11 +1,11 @@
 {
-  "name": "freebuff.com application",
-  "short_name": "freebuff.com",
-  "description": "freebuff.com application",
+  "name": "MambaVerify",
+  "short_name": "MambaVerify",
+  "description": "MambaVerify — paste a suspicious message, get an instant risk analysis, search community scam reports, and learn to spot common scams.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "background_color": "#0b0a1a",
+  "theme_color": "#0b0a1a",
   "icons": [
     {
       "src": "/logo.png",

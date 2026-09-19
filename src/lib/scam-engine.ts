@@ -1,5 +1,5 @@
 /**
- * ScamShield AI — local rules-based scam detection engine.
+ * MambaVerify — local rules-based scam detection engine.
  * No AI APIs. Pure heuristics, weighted phrases and structural patterns.
  */
 

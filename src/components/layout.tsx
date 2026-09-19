@@ -43,13 +43,13 @@ export function SiteHeader() {
           <span className="relative flex items-center">
             <img
               src={logo}
-              alt="ScamShield AI"
+              alt="MambaVerify"
               className="size-7 rounded-md transition-transform duration-300 group-hover:scale-110"
             />
             <span className="pointer-events-none absolute inset-0 rounded-md shadow-[0_0_16px_2px_oklch(0.7_0.15_220/45%)]" />
           </span>
           <span className="text-[15px] font-semibold tracking-tight">
-            ScamShield<span className="text-gradient">&nbsp;AI</span>
+            Mamba<span className="text-gradient">Verify</span>
           </span>
         </Link>
 
@@ -185,7 +185,7 @@ export function SiteFooter() {
         <div className="max-w-sm">
           <div className="flex items-center gap-2.5">
             <img src={logo} alt="" className="size-6 rounded-md" />
-            <span className="text-sm font-semibold">ScamShield AI</span>
+            <span className="text-sm font-semibold">MambaVerify</span>
           </div>
           <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
             A community shield against scams. Free, private, and powered by
@@ -221,7 +221,7 @@ export function SiteFooter() {
       <div className="border-t hairline">
         <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-5 sm:px-8">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} ScamShield AI. For awareness only —
+            © {new Date().getFullYear()} MambaVerify. For awareness only —
             always verify with official channels.
           </p>
         </div>
